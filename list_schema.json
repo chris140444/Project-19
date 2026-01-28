@@ -1,0 +1,86 @@
+{
+  "listName": "Seguimiento de Actividades",
+  "columns": [
+    {
+      "name": "Title",
+      "displayName": "Actividad",
+      "type": "Text",
+      "required": true
+    },
+    {
+      "name": "Clasificacion1",
+      "displayName": "Clasificación 1",
+      "type": "Choice",
+      "choices": [
+        "Proyecto A",
+        "Proyecto B",
+        "Proyecto C"
+      ]
+    },
+    {
+      "name": "Clasificacion2",
+      "displayName": "Clasificación 2",
+      "type": "Choice",
+      "choices": [
+        "Subproyecto 1",
+        "Subproyecto 2"
+      ]
+    },
+    {
+      "name": "Clasificacion3",
+      "displayName": "Clasificación 3",
+      "type": "Choice",
+      "choices": [
+        "Fase Alfa",
+        "Fase Beta"
+      ]
+    },
+    {
+      "name": "TipoProyecto",
+      "displayName": "Tipo de Proyecto",
+      "type": "Choice",
+      "choices": [
+        "Desarrollo",
+        "Mantenimiento",
+        "Consultoría"
+      ]
+    },
+    {
+      "name": "Prioridad",
+      "displayName": "Prioridad",
+      "type": "Choice",
+      "choices": [
+        "Alta",
+        "Media",
+        "Baja"
+      ]
+    },
+    {
+      "name": "AsignadoA",
+      "displayName": "Asignado a",
+      "type": "Person"
+    },
+    {
+      "name": "DuenoProyecto",
+      "displayName": "Dueño del Proyecto",
+      "type": "Person"
+    },
+    {
+      "name": "Estatus",
+      "displayName": "Estatus",
+      "type": "Choice",
+      "choices": [
+        "En tiempo",
+        "Por vencer",
+        "Finalizado",
+        "En proceso",
+        "Pendiente"
+      ]
+    },
+    {
+      "name": "FechaProgramada",
+      "displayName": "Fecha Programada",
+      "type": "DateTime"
+    }
+  ]
+}
